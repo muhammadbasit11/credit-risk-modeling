@@ -1,0 +1,14 @@
+# Replace with exact versions from the model training environment before deployment.
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+seaborn
+scipy
+statsmodels
+imbalanced-learn
+xgboost
+optuna
+jupyter
