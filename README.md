@@ -226,10 +226,4 @@ The application is designed for Streamlit Community Cloud. Commit the applicatio
 
 **Muhammad Basit** — Computer Science student exploring Machine Learning, Data Science, AI Engineering and MLOps.
 
-## Acknowledgments
-
-Thanks to Codebasics for the project-based machine learning learning resources that supported this work.
-
-## License
-
 No license is specified here until the author confirms the intended code license and third-party dataset and course-material permissions. Dataset and course-material rights may differ from rights to original project code.
